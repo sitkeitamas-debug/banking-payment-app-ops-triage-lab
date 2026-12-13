@@ -1,4 +1,4 @@
-# Payment App Operations & Triage Lab
+# Banking Payment App Operations & Triage Lab
 
 ## Overview
 This repository simulates core **Application Operations (L1/L2)** workflows for a critical payment and transaction backend service. It focuses on proactive log monitoring, incident triage, structured troubleshooting (Runbook-driven operations), and basic SQL data verification.
