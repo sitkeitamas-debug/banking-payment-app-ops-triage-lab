@@ -1,0 +1,10 @@
+2026-12-13 19:40:01 [INFO] TXN-10041 | Payment authorization approved | amount=14500 HUF | latency=42ms
+2026-12-13 19:40:05 [INFO] TXN-10042 | Card settlement completed | amount=8900 HUF | latency=38ms
+2026-12-13 19:40:12 [WARN] TXN-10043 | Upstream bank gateway slow response | latency=1850ms
+2026-12-13 19:40:18 [ERROR] TXN-10044 | Connection timeout to clearing host | code=ERR_TIMEOUT | retry=1
+2026-12-13 19:40:22 [INFO] TXN-10044 | Retry succeeded | amount=32000 HUF | latency=110ms
+2026-12-13 19:41:03 [ERROR] TXN-10045 | Database deadlock detected during balance lock | code=ERR_DB_LOCK
+2026-12-13 19:41:09 [CRITICAL] TXN-10046 | Payment processor queue threshold exceeded (92%) | node=pay-node-02
+2026-12-13 19:41:15 [ERROR] TXN-10047 | Connection refused by ISO8583 authorization service | code=ERR_CONN_REFUSED
+2026-12-13 19:41:30 [INFO] TXN-10048 | Payment authorization approved | amount=4200 HUF | latency=45ms
+2026-12-13 19:42:02 [CRITICAL] TXN-10049 | Unhandled transaction rollback failure | code=ERR_TXN_ROLLBACK
